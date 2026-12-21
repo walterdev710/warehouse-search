@@ -78,7 +78,7 @@ public class ProductController : IProductController
 
     public CommandResult Export(IReadOnlyList<string> args)
     {
-        if (args.Count != 1)
+        if (args.Count != 1 || string.IsNullOrWhiteSpace(args[0]))
         {
             return CommandResult.Error("Usage: export <file>. Put quotes around a name with spaces.");
         }

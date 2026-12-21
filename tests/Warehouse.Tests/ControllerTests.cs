@@ -88,6 +88,8 @@ public static class ControllerTests
         {
             var controller = Create();
             Check.True(!controller.Export(["out.txt"]).Success, "nothing was shown yet");
+            controller.List([]);
+            Check.True(!controller.Export([""]).Success, "empty file name");
 
             controller.Search(["name=sofa"]);
             Check.True(!controller.Export(["out.txt"]).Success, "last search was empty");
