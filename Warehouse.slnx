@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Warehouse.Controllers/Warehouse.Controllers.csproj" />
+    <Project Path="src/Warehouse.DataAccess/Warehouse.DataAccess.csproj" />
+    <Project Path="src/Warehouse.Domain/Warehouse.Domain.csproj" />
+    <Project Path="src/Warehouse.Services/Warehouse.Services.csproj" />
+    <Project Path="src/Warehouse.View/Warehouse.View.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Warehouse.Tests/Warehouse.Tests.csproj" />
+  </Folder>
+</Solution>

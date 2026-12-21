@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Warehouse.Domain/Warehouse.Domain.csproj" />
+    <ProjectReference Include="../Warehouse.Services/Warehouse.Services.csproj" />
+  </ItemGroup>
+</Project>

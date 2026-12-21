@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Warehouse.Domain/Warehouse.Domain.csproj" />
+    <ProjectReference Include="../../src/Warehouse.DataAccess/Warehouse.DataAccess.csproj" />
+    <ProjectReference Include="../../src/Warehouse.Services/Warehouse.Services.csproj" />
+    <ProjectReference Include="../../src/Warehouse.Controllers/Warehouse.Controllers.csproj" />
+    <ProjectReference Include="../../src/Warehouse.View/Warehouse.View.csproj" />
+  </ItemGroup>
+</Project>
