@@ -8,4 +8,7 @@
     <ProjectReference Include="../Warehouse.Services/Warehouse.Services.csproj" />
     <ProjectReference Include="../Warehouse.Controllers/Warehouse.Controllers.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="../../data/inventory.txt" Link="data/inventory.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
 </Project>
