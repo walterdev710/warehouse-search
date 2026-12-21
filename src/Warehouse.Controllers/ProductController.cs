@@ -7,6 +7,10 @@ public class ProductController : IProductController
 {
     private const int DefaultLowStock = 10;
 
+    // Enum.TryParse would also accept numbers, so only these names are allowed.
+    private static readonly Dictionary<string, SortField> SortFields =
+        Enum.GetValues<SortField>().ToDictionary(f => f.ToString(), StringComparer.OrdinalIgnoreCase);
+
     private readonly IProductService _service;
 
     // The products shown by the last command, which is what "export" writes.
@@ -25,8 +29,7 @@ public class ProductController : IProductController
         var field = SortField.Id;
         var order = args.Count > 1 ? args[1].ToLowerInvariant() : "asc";
 
-        // Enum.TryParse would also accept numbers, so only the names are allowed.
-        if (args.Count > 0 && !Enum.GetValues<SortField>().ToDictionary(f => f.ToString(), StringComparer.OrdinalIgnoreCase).TryGetValue(args[0], out field))
+        if (args.Count > 0 && !SortFields.TryGetValue(args[0], out field))
         {
             return CommandResult.Error($"Unknown sort field '{args[0]}'. {usage}");
         }
