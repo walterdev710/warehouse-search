@@ -82,14 +82,7 @@ I did not use a test framework or any other NuGet package. The tests are a conso
 
 ## Progress
 
-| Part | Done |
-| --- | --- |
-| Domain | product classes, ranges, criteria, interfaces |
-| DataAccess | file reading with error report, export |
-| Services | sorting, search, find by ID, low stock |
-| Controllers | all commands and input checks |
-| View | start screen, menu, command loop, table output |
-| Tests | every layer and one integration test, all passing |
+All the layers are written. Domain has the product classes and interfaces, DataAccess reads the inventory and writes exports, Services sorts and searches, Controllers handles every command and checks its input, and View has the start screen, menu and tables. Each layer has tests, there is one integration test, and all of them pass.
 
 ## Completion reflection
 
