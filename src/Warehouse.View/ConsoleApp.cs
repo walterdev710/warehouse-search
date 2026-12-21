@@ -49,7 +49,7 @@ public class ConsoleApp
             _output.Write("\n> ");
             var line = _input.ReadLine();
 
-            // ReadLine gives null when the input ends, for example after Ctrl+D.
+            // ReadLine gives null when the input ends, for example after Ctrl+Z on Windows or Ctrl+D on Linux.
             if (line is null || !Handle(line))
             {
                 break;
