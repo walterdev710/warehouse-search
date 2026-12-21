@@ -1,0 +1,8 @@
+# Some of these lines are wrong on purpose, to show how they are reported.
+linen;1;Cotton Sheet;Sheets;18.50;10;Cotton;Single
+linen;2;No Price Sheet;Sheets;abc;10;Cotton;Single
+dish;3;Plate;Plates;5.00;-4;Ceramic;1
+sofa;4;Big Sofa;Furniture;100.00;1;Wood;1
+dish;1;Repeated Id;Plates;5.00;4;Ceramic;1
+dish;5;Missing Fields
+dish;6;Mug;Cups;4.50;20;Ceramic;1
