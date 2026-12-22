@@ -96,6 +96,33 @@ The advanced items were listed as future work and were not started.
 
 The main difference from the plan is the schedule. The guide expects 11 weeks with checkpoints along the way, but the work was done in a short time before the deadline, so there were no intermediate checkpoints.
 
+### What went well
+
+- The layers stayed separate. Each layer has its own tests, and the service and controller tests run on products kept in memory, with no file.
+- All basic and additional functionality works, and the integration test goes through every layer.
+- Wrong lines in the inventory file are reported and skipped, so the program does not stop on bad data.
+
+### What went badly
+
+- The work was done in a very short time. There were no intermediate results to show the instructor and no feedback before the end.
+- The plan dates were all the same day, so the plan did not help to track progress.
+
+### What was unnecessary or missing
+
+- Nothing in the code was unnecessary, because the advanced items were left out on purpose.
+- Missing: adding, changing and removing products, a database instead of the text file, and a graphical interface.
+
+### What needs more focus or time
+
+- Testing with larger inventory files and unusual input, such as very long names or prices with a comma.
+- The view layer has the fewest tests, because most of its work is printing.
+
+### Recommendations for improvement
+
+- Plan the stages with real dates and show an intermediate result at the end of each one.
+- Add product editing first, then a database behind the same repository interface, so the other layers do not change.
+- Keep the report updated after each stage, not at the end.
+
 ## Demonstration scenario
 
 1. Start the program and show the start screen.
